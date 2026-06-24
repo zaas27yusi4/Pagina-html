@@ -1,0 +1,5 @@
+########SISTEMA FUNCIONALIDADES###############################
+
+
+1.-Tiene registro auque no tenga conexión a internet
+ 

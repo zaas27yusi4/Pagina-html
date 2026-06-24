@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<head>
+  <title> Arcor </title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+
+<body >
+  <header style="background-color: #0098D3; color:aliceblue; padding:3px 15px; display: flex; justify-content: center; align-items: center; gap: 16px;">
+    <h1>
+      Arcor
+    </h1>  
+    🔎<input style="border-radius: 8px ;flex:5" >
+    <nav style="flex:1">
+      <a href="" style="padding: 3px 3px; ">Inicio</a>
+      <a href="" style="padding: 3px 3px   ;">Productos</a>
+      <a href="" style="padding: 3px 3px   ;">Acerca de</a>
+    </nav>
+  </header>
+  pagina basada en "https://arcorencasa.com/" 
+  <main style="display:flex; flex-direction: column; gap:15px">
+  
+    
+
+
+    // Aqui viene la configuraciòn de la pagina web 
+    
+    <section class="carusel" style="display: flex; gap: 16px; align-items: center;text-align: center;flex:3; ">
+
+      <section style="flex:1">
+        Espacio blanco  
+      </section>
+
+      <section style="flex:2">
+        <img src="fanta.jpg" style="width: 100%;display: block;">
+      </section>
+
+      <section style="flex:1">
+        Espacio blanco
+      </section>
+
+    </section>
+
+    <section class="Promociones" style="text-align: center; flex:2">
+      Aqui van todas las promociones del mercado 
+    </section>
+    
+    <!--Clase Productoss en fila-->
+    <section class="Productos">
+      <!--Codigo Javascript-->
+      <article id="contenedor-productos" class="carusel">
+        <!--Aqui viene las tarjetas-->
+      </article>
+    </div>
+  
+    <!--Formulario-->
+    <button id="btn-comprar"> Formulario </button>
+    <!--Aqui se ve las varibales de las tarjetas  -->
+    <div id="modal" class="superponer-modal">
+      <div id="modal-carrito"> 
+        <input id="web-nombre" placeholder="Nombre completo"><br>
+        <input id="web-id" placeholder="CI"><br>
+        <input id="web-telefono" placeholder="Celular"><br>
+        <!--Aqui esta el button de comprar-->
+        <button id="btn-datos" >Registrar</button>
+        <button id="btn-cancelar"> Cancelar </button> 
+        
+      </div>
+     
+    </div>
+    
+
+    
+      
+
+
+
+
+
+  </main>
+
+  
+  
+  <script type="module" src="js/app.js"></script>
+  
+</body>

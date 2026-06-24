@@ -1,0 +1,48 @@
+/* Tabla general */
+#tabla-ventas {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+/* Encabezados */
+#tabla-ventas thead tr {
+  background-color: #0098D3;
+  color: white;
+}
+
+#tabla-ventas th {
+  padding: 12px 16px;
+  text-align: left;
+}
+
+/* Celdas */
+#tabla-ventas td {
+  padding: 10px 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Filas alternas para facilitar la lectura */
+#tabla-ventas tbody tr:nth-child(even) {
+  background-color: #f5f5f5;
+}
+
+/* Efecto hover al pasar el mouse */
+#tabla-ventas tbody tr:hover {
+  background-color: #e8f4fd;
+}
+
+
+.superponer-modal-reportes {
+  display: none;
+  flex-direction: column;
+  position: fixed;
+  top: 0; left: 50%;
+  width: 50%; height: 50%;
+  background: rgba(0,0,0,0.5);
+  justify-content:center;
+  align-items:center;
+}
+.superponer-modal-reportes.visible {
+  display: flex
+}
